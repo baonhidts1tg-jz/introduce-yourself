@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OPTIONAL - Introduce Yourself</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #ffffff; color: #333; }
+    
+    /* Header xanh dương */
+    header {
+      background-color: #1967d2;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    header p { font-size: 1rem; opacity: 0.9; }
+
+    /* Nội dung chính */
+    main { max-width: 1000px; margin: 50px auto; padding: 0 20px; }
+    section { margin-bottom: 50px; }
+    h2 { font-size: 1.5rem; margin-bottom: 15px; color: #111; }
+    .about-text { line-height: 1.6; color: #444; max-width: 800px; }
+
+    /* Lưới 6 ảnh Responsive */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+    }
+    .photo-placeholder {
+      height: 120px;
+      background: linear-gradient(135deg, #dce3eb 0%, #eef2f6 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #555;
+      font-weight: 500;
+    }
+    .card img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-caption { padding: 10px; font-size: 0.85rem; color: #555; }
+
+    /* Footer */
+    footer { text-align: center; padding: 30px; color: #888; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>OPTIONAL - Introduce Yourself</h1>
+    <p>Responsive project submission</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About</h2>
+      <p class="about-text">
+        A responsive submission for the peer-reviewed assignment. The layout adapts to different screen sizes with a fluid grid and responsive image gallery.
+      </p>
+    </section>
+
+    <section>
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <div class="card">
+          <div class="photo-placeholder">Photo 1</div>
+          <div class="card-caption">Item 1</div>
+        </div>
+        <div class="card">
+          <div class="photo-placeholder">Photo 2</div>
+          <div class="card-caption">Item 2</div>
+        </div>
+        <div class="card">
+          <div class="photo-placeholder">Photo 3</div>
+          <div class="card-caption">Item 3</div>
+        </div>
+        <div class="card">
+          <div class="photo-placeholder">Photo 4</div>
+          <div class="card-caption">Item 4</div>
+        </div>
+        <div class="card">
+          <div class="photo-placeholder">Photo 5</div>
+          <div class="card-caption">Item 5</div>
+        </div>
+        <div class="card">
+          <div class="photo-placeholder">Photo 6</div>
+          <div class="card-caption">Item 6</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Built for the course project
+  </footer>
+
+</body>
+</html>
